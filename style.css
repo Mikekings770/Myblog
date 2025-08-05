@@ -1,0 +1,79 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+header {
+    padding: 0 50px;
+}
+
+header nav div h2 {
+    color: #fff;
+}
+
+header nav ul {
+    display: flex;
+    gap: 20px;
+}
+
+header nav ul li {
+    list-style-type: none;
+}
+
+header nav a {
+    color: #fff;
+    text-decoration: none;
+}
+
+header nav ul li a:hover {
+    color: #ffff00;
+}
+
+.form {
+    width: 70%;
+    margin: auto;
+    border: 1px solid green;
+    padding: 20px;
+    margin-top: 50px;
+}
+
+table {
+    width: 60%;
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid green;
+}
+
+tr:nth-child(even) {
+    background-color: red;
+}
+
+tfoot tr td {
+    text-align: center;
+    color: #022702;
+}
+
+
+.blog-section {
+    text-align: center;
+    border: 1px solid green;
+    margin: 20px 50px;
+    padding: 20px;
+}
+
+.blog{
+    background-color: #fff;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 20px;
+    box-shadow: 0 0 5px rgb(0, 0, 0, 0.2);
+    text-align: left;
+}
+
+
+
